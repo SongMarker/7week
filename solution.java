@@ -22,6 +22,14 @@ public class Solution {
         System.out.println("알파벳 모음(A, E, I, O, U)으로 이루어진 단어를 입력하세요 (최대 5글자):");
         System.out.print("> ");
         
+          if (sc.hasNext()) {
+            String userInput = sc.next().toUpperCase(); // 소문자 입력 대응
+            int result = sol.solution(userInput);
+            
+            System.out.println("사전 순서 결과: " + result);
+        }
+
+
         sc.close();
     }
 }
